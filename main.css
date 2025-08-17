@@ -1,0 +1,113 @@
+
+
+h2 {
+    color:  black;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+}
+.navbar-brand,
+.navbar-nav .nav-link {
+    font-family: 'Alegreya', serif !important;
+    font-weight: 400 !important;
+    font-size: 1.2rem !important;
+}
+.team-member img {
+  width: 200px;       
+  height: 200px;      
+  object-fit: cover; 
+  border-radius: 50%; 
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.video-section {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+}
+
+#video-video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+    z-index: -2;
+}
+
+.video-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.4); 
+    z-index: -1;
+}
+
+.video-content {
+    position: relative;
+    z-index: 1;
+    color: white;
+    text-align: center;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+
+
+.video-content h1 {
+    font-size: 3rem;
+    font-weight: bold;
+}
+
+.video-content p {
+    font-size: 1.2rem;
+}
+
+
+/* main body space padding */
+
+body {
+    padding-bottom: 0px; 
+}
+
+.main-content {
+    padding: 20px 20px;
+    background: white;
+}
+
+.portfolio-item img {
+    width: 100%;       
+    height: 250px;     
+    object-fit: cover; 
+}
+
+.my-plus {
+    color: grey; 
+    text-shadow: 0 0 5px grey; 
+    opacity: 0;
+    transition: opacity 0.3s ease-in-out;
+}
+
+.portfolio-item:hover .my-plus {
+    opacity: 1;
+}
+.welcome-to-flowzone {
+  font-size: 3rem;
+  font-weight: bold;
+  text-align: center;
+  color: #00FFFF; /* neon cyan */
+  text-shadow: 0 0 10px #00FFFF, 0 0 20px #0088FF, 0 0 30px #0044FF;
+  margin: 40px 0;
+}
+
+
+
+
+
+

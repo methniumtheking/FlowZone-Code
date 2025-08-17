@@ -1,0 +1,307 @@
+{% extends "template.html" %} {% block title %} Games {% endblock %}
+
+
+{% block content %}
+
+<!-- Header-->
+        <header class="bg-dark py-5">
+            <div class="container px-4 px-lg-5 my-5">
+                <div class="text-center text-white">
+                    <h1 class="display-4 fw-bolder">Game Library</h1>
+                </div>
+            </div>
+        </header>
+        <!-- Section-->
+        <section class="py-5">
+            <div class="container px-4 px-lg-5 mt-5">
+                <div class="row gx-4 gx-lg-5 row-cols-2 row-cols-md-3 row-cols-xl-4 justify-content-center">
+                    <div class="col mb-5">
+                        <div class="card h-100">
+                            <!-- Product image-->
+                            <img class="img-fluid" src="static/assets/img/rdr2.jpg" alt="..." />
+                            <!-- Product details-->
+                            <div class="card-body p-4">
+                                <div class="text-center">
+                                    <!-- Product name-->
+                                    <h5 class="fw-bolder">Read Dead Redemption 2</h5>
+                                    <!-- Product price-->
+                                    $60.00 - $70.00
+                                </div>
+                                <span class="badge bg-primary">Action / Adventure</span>
+                                <span class="badge bg-primary">Open World</span>
+                                <span class="badge bg-primary">Western</span>
+                            </div>
+                            <!-- Product actions-->
+                            <div class="card-footer p-4 pt-0 border-top-0 bg-transparent">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col mb-5">
+                        <div class="card h-100">
+                            <!-- Sale badge-->
+                            <div class="badge bg-dark text-white position-absolute" style="top: 0.5rem; right: 0.5rem">Sale</div>
+                            <!-- Product image-->
+                            <img class="img-fluid" src="static/assets/img/eldenring.jpg" alt="..." />
+                            <!-- Product details-->
+                            <div class="card-body p-4">
+                                <div class="text-center">
+                                    <!-- Product name-->
+                                    <h5 class="fw-bolder">Elden Ring (Standard Edition)</h5>
+                                    <!-- Product reviews-->
+                                    <div class="d-flex justify-content-center small text-warning mb-2">
+                                        <div class="bi-star-fill"></div>
+                                        <div class="bi-star-fill"></div>
+                                        <div class="bi-star-fill"></div>
+                                        <div class="bi-star-fill"></div>
+                                        <div class="bi-star-fill"></div>
+                                    </div>
+                                    <!-- Product price-->
+                                    <span class="text-muted text-decoration-line-through">$59.99</span>
+                                    $49.99
+                                </div>
+                                <span class="badge bg-primary">Action / Adventure</span>
+                                <span class="badge bg-primary">RPG</span>
+                                <span class="badge bg-primary">Fantasy</span>
+                            </div>
+                            <!-- Product actions-->
+                            <div class="card-footer p-4 pt-0 border-top-0 bg-transparent">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col mb-5">
+                        <div class="card h-100">
+                            <!-- Sale badge-->
+                            <div class="badge bg-dark text-white position-absolute" style="top: 0.5rem; right: 0.5rem">Sale</div>
+                            <!-- Product image-->
+                            <img class="img-fluid" src="static/assets/img/ragnarok.jpg" alt="..." />
+                            <!-- Product details-->
+                            <div class="card-body p-4">
+                                <div class="text-center">
+                                    <!-- Product name-->
+                                    <h5 class="fw-bolder">God of War Ragnarök</h5>
+                                    <!-- Product price-->
+                                    <span class="text-muted text-decoration-line-through">$79.99</span>
+                                    $89.99
+                                </div>
+                                <span class="badge bg-primary">Action / Adventure</span>
+                                <span class="badge bg-primary">Mythology</span>
+                            </div>
+                            <!-- Product actions-->
+                            <div class="card-footer p-4 pt-0 border-top-0 bg-transparent">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col mb-5">
+                        <div class="card h-100">
+                            <!-- Product image-->
+                            <img class="img-fluid" src="static/assets/img/helldivers.jpg" alt="..." />
+                            <!-- Product details-->
+                            <div class="card-body p-4">
+                                <div class="text-center">
+                                    <!-- Product name-->
+                                    <h5 class="fw-bolder">Helldivers 2</h5>
+                                    <!-- Product reviews-->
+                                    <div class="d-flex justify-content-center small text-warning mb-2">
+                                        <div class="bi-star-fill"></div>
+                                        <div class="bi-star-fill"></div>
+                                        <div class="bi-star-fill"></div>
+                                        <div class="bi-star-fill"></div>
+                                        <div class="bi-star-fill"></div>
+                                    </div>
+                                    <!-- Product price-->
+                                    $59.99
+                                </div>
+                                <span class="badge bg-primary">Tactical Shooter</span>
+                                <span class="badge bg-primary">Co-op Multiplayer</span>
+                            </div>
+                            <!-- Product actions-->
+                            <div class="card-footer p-4 pt-0 border-top-0 bg-transparent">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col mb-5">
+                        <div class="card h-100">
+                            <!-- Sale badge-->
+                            <div class="badge bg-dark text-white position-absolute" style="top: 0.5rem; right: 0.5rem">Sale</div>
+                            <!-- Product image-->
+                            <img class="img-fluid" src="static/assets/img/spiderman.png" alt="..." />
+                            <!-- Product details-->
+                            <div class="card-body p-4">
+                                <div class="text-center">
+                                    <!-- Product name-->
+                                    <h5 class="fw-bolder">Marvel's Spiderman 2</h5>
+                                    <!-- Product price-->
+                                    <span class="text-muted text-decoration-line-through">$129.99</span>
+                                    $99.99
+                                </div>
+                                <span class="badge bg-primary">Action / Adventure</span>
+                                <span class="badge bg-primary">Open World</span>
+                                <span class="badge bg-primary">Superhero</span>
+                            </div>
+                            <!-- Product actions-->
+                            <div class="card-footer p-4 pt-0 border-top-0 bg-transparent">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col mb-5">
+                        <div class="card h-100">
+                            <!-- Product image-->
+                            <img class="img-fluid" src="static/assets/img/starfield.jpg" alt="..." />
+                            <!-- Product details-->
+                            <div class="card-body p-4">
+                                <div class="text-center">
+                                    <!-- Product name-->
+                                    <h5 class="fw-bolder">Starfield</h5>
+                                    <!-- Product price-->
+                                    $69.99
+                                </div>
+                                <span class="badge bg-primary">Action / Adventure</span>
+                                <span class="badge bg-primary">Open World</span>   
+                                <span class="badge bg-primary">Sci-Fi</span>
+                            </div>
+                            <!-- Product actions-->
+                            <div class="card-footer p-4 pt-0 border-top-0 bg-transparent">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col mb-5">
+                        <div class="card h-100">
+                            <!-- Sale badge-->
+                            <div class="badge bg-dark text-white position-absolute" style="top: 0.5rem; right: 0.5rem">Sale</div>
+                            <!-- Product image-->
+                            <img class="img-fluid" src="static/assets/img/horizon.jpg" alt="..." />
+                            <!-- Product details-->
+                            <div class="card-body p-4">
+                                <div class="text-center">
+                                    <!-- Product name-->
+                                    <h5 class="fw-bolder">Horizon Forbidden West</h5>
+                                    <!-- Product reviews-->
+                                    <div class="d-flex justify-content-center small text-warning mb-2">
+                                        <div class="bi-star-fill"></div>
+                                        <div class="bi-star-fill"></div>
+                                        <div class="bi-star-fill"></div>
+                                        <div class="bi-star-fill"></div>
+                                        <div class="bi-star-fill"></div>
+                                    </div>
+                                    <!-- Product price-->
+                                    <span class="text-muted text-decoration-line-through">$69.99</span>
+                                    $59.99
+                                </div>
+                            <span class="badge bg-primary">Action / Adventure</span>
+                            <span class="badge bg-primary">RPG</span>
+                            <span class="badge bg-primary">Open World</span>
+                            </div>
+                            <!-- Product actions-->
+                            <div class="card-footer p-4 pt-0 border-top-0 bg-transparent">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col mb-5">
+                        <div class="card h-100">
+                            <!-- Product image-->
+                            <img class="img-fluid" src="static/assets/img/legacy.jpg" alt="..." />
+                            <!-- Product details-->
+                            <div class="card-body p-4">
+                                <div class="text-center">
+                                    <!-- Product name-->
+                                    <h5 class="fw-bolder">Uncharted Legacy of Thieves Collection</h5>
+                                    <!-- Product reviews-->
+                                    <div class="d-flex justify-content-center small text-warning mb-2">
+                                        <div class="bi-star-fill"></div>
+                                        <div class="bi-star-fill"></div>
+                                        <div class="bi-star-fill"></div>
+                                        <div class="bi-star-fill"></div>
+                                        <div class="bi-star-fill"></div>
+                                    </div>
+                                    <!-- Product price-->
+                                    $69.99
+                                </div>
+                                <span class="badge bg-primary">Action / Adventure</span>
+                                <span class="badge bg-primary">Puzzle</span>
+                                <span class="badge bg-primary">Third-Person Shooter</span>
+                            </div>
+                            <!-- Product actions-->
+                            <div class="card-footer p-4 pt-0 border-top-0 bg-transparent">
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Extra Row of Sale Items -->
+<div class="col mb-5">
+    <div class="card h-100">
+        <!-- Sale badge-->
+        <div class="badge bg-dark text-white position-absolute" style="top: 0.5rem; right: 0.5rem">Sale</div>
+        <!-- Product image-->
+        <img class="img-fluid" src="static/assets/img/gran.jpg" alt="..." />
+        <!-- Product details-->
+        <div class="card-body p-4">
+            <div class="text-center">
+                <!-- Product name-->
+                <h5 class="fw-bolder">Gran Turismo 7</h5>
+                <!-- Product price-->
+                <span class="text-muted text-decoration-line-through">$60.00</span>
+                $39.99
+            </div>
+                        <span class="badge bg-primary">Sports</span>
+                        <span class="badge bg-primary">Racing</span>
+        </div>
+
+        <div class="card-footer p-4 pt-0 border-top-0 bg-transparent">
+        </div>
+    </div>
+</div>
+
+<div class="col mb-5">
+    <div class="card h-100">
+        <div class="badge bg-dark text-white position-absolute" style="top: 0.5rem; right: 0.5rem">Sale</div>
+        <img class="img-fluid" src="static/assets/img/death.jpg" alt="..." />
+        <div class="card-body p-4">
+            <div class="text-center">
+                <h5 class="fw-bolder">Death Stranding 2: On the Beach</h5>
+                <span class="text-muted text-decoration-line-through">$69.99</span>
+                $59.99
+            </div>
+            <span class="badge bg-primary">Action / Adventure</span>
+            <span class="badge bg-primary">Sci-Fi</span>
+            <span class="badge bg-primary">Open World</span>
+        </div>
+        <div class="card-footer p-4 pt-0 border-top-0 bg-transparent">
+        </div>
+    </div>
+</div>
+
+
+<div class="col mb-5">
+    <div class="card h-100">
+        <img class="img-fluid" src="static/assets/img/nfl.jpg" alt="..." />
+        <div class="card-body p-4">
+            <div class="text-center">
+                <h5 class="fw-bolder">Madden NFL 24</h5>
+                $89.99
+            </div>
+            <span class="badge bg-primary">Sports</span>
+            <span class="badge bg-primary">Multiplayer Online</span>
+        </div>
+        <div class="card-footer p-4 pt-0 border-top-0 bg-transparent">
+        </div>
+    </div>
+</div>
+
+<div class="col mb-5">
+    <div class="card h-100">
+        <img class="img-fluid" src="static/assets/img/sport.jpg" alt="..." />
+        <div class="card-body p-4">
+            <div class="text-center">
+                <h5 class="fw-bolder">NBA 2K25</h5>
+                $69.99
+            </div>
+            <span class="badge bg-primary">Sports</span>
+            <span class="badge bg-primary">Multiplayer Online</span>
+        </div>
+        <div class="card-footer p-4 pt-0 border-top-0 bg-transparent">
+        </div>
+
+                </div>
+            </div>
+        </section>
+
+{% endblock %}

@@ -1,0 +1,535 @@
+{% extends "template.html" %} {% block title %} Home {% endblock %}
+
+{% block content %}
+
+
+        <!-- Services-->
+        <section class="page-section" id="services">
+            <div class="container">
+                <div class="text-center">
+                    <h2 class="section-heading text-uppercase">Best Game Store</h2>
+                    <h3 class="section-subheading text-muted">Nobody flows like us.</h3>
+                </div>
+                <div class="row text-center">
+                    <div class="col-md-4">
+                        <span class="fa-stack fa-4x">
+                            <i class="fas fa-circle fa-stack-2x text-primary"></i>
+                            <i class="fas fa-shopping-cart fa-stack-1x fa-inverse"></i>
+                        </span>
+                        <h4 class="my-3">Extensive Emperor Library</h4>
+                        <p class="text-muted">Our extensive emperor library is our wide game library that offers a wide variety of games and titles for every type of player. From action-packed adventures and competitive multiplayer games to relaxing puzzles and story-driven experiences, there’s something for everyone to enjoy.</p>
+                    </div>
+                    <div class="col-md-4">
+                        <span class="fa-stack fa-4x">
+                            <i class="fas fa-circle fa-stack-2x text-primary"></i>
+                            <i class="fas fa-laptop fa-stack-1x fa-inverse"></i>
+                        </span>
+                        <h4 class="my-3">Premium Trade Hub</h4>
+                        <p class="text-muted">The Premium Trade Hub is your trusted destination for buying, selling, and exchanging top-quality games and collectibles. We provide a safe, fast, and reliable platform where players can trade with confidence.</p>
+                    </div>
+                    <div class="col-md-4">
+                        <span class="fa-stack fa-4x">
+                            <i class="fas fa-circle fa-stack-2x text-primary"></i>
+                            <i class="fas fa-lock fa-stack-1x fa-inverse"></i>
+                        </span>
+                        <h4 class="my-3">Exclusie Member Rewards</h4>
+                        <p class="text-muted">Unlock special perks with our Exclusive Member Rewards program. Enjoy early access to new releases, special discounts on popular titles, and members-only giveaways. Your loyalty earns you more—play, collect points, and redeem them for premium gaming experiences.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Portfolio Grid-->
+<section class="page-section bg-light" id="portfolio">
+    <div class="container">
+        <div class="text-center">
+            <h2 class="section-heading text-uppercase">Top Selling Game Genres</h2>
+            <h3 class="section-subheading text-muted">Game on, stay strong, play long!</h3>
+        </div>
+        <div class="row">
+                        <!-- Portfolio item 1-->
+ <!-- Portfolio item 1 -->
+            <div class="col-lg-4 col-sm-6 mb-4">
+                <div class="portfolio-item">
+                    <a class="portfolio-link" data-bs-toggle="modal" href="#portfolioModal1">
+                        <div class="position-relative">
+                            <img class="img-fluid" src="static/assets/img/rpg.jpg" alt="RPG" />
+                            <div class="position-absolute top-50 start-50 translate-middle">
+                                <i class="fas fa-plus fa-3x my-plus"></i>
+                            </div>
+                        </div>
+                    </a>
+                    <div class="portfolio-caption">
+                        <div class="portfolio-caption-heading">Role Playing Game (RPG)</div>
+                        <div class="portfolio-caption-subheading text-muted">#1</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Portfolio item 2 -->
+            <div class="col-lg-4 col-sm-6 mb-4">
+                <div class="portfolio-item">
+                    <a class="portfolio-link" data-bs-toggle="modal" href="#portfolioModal2">
+                        <div class="position-relative">
+                            <img class="img-fluid" src="static/assets/img/sport.jpg" alt="Sports" />
+                            <div class="position-absolute top-50 start-50 translate-middle">
+                                <i class="fas fa-plus fa-3x my-plus"></i>
+                            </div>
+                        </div>
+                    </a>
+                    <div class="portfolio-caption">
+                        <div class="portfolio-caption-heading">Sports</div>
+                        <div class="portfolio-caption-subheading text-muted">#2</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Portfolio item 3 -->
+            <div class="col-lg-4 col-sm-6 mb-4">
+                <div class="portfolio-item">
+                    <a class="portfolio-link" data-bs-toggle="modal" href="#portfolioModal3">
+                        <div class="position-relative">
+                            <img class="img-fluid" src="static/assets/img/fps.jpg" alt="FPS / Shooter" />
+                            <div class="position-absolute top-50 start-50 translate-middle">
+                                <i class="fas fa-plus fa-3x my-plus"></i>
+                            </div>
+                        </div>
+                    </a>
+                    <div class="portfolio-caption">
+                        <div class="portfolio-caption-heading">FPS / Shooter</div>
+                        <div class="portfolio-caption-subheading text-muted">#3</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Portfolio item 4 -->
+            <div class="col-lg-4 col-sm-6 mb-4 mb-lg-0">
+                <div class="portfolio-item">
+                    <a class="portfolio-link" data-bs-toggle="modal" href="#portfolioModal4">
+                        <div class="position-relative">
+                            <img class="img-fluid" src="static/assets/img/fighting.jpg" alt="Fighting" />
+                            <div class="position-absolute top-50 start-50 translate-middle">
+                                <i class="fas fa-plus fa-3x my-plus"></i>
+                            </div>
+                        </div>
+                    </a>
+                    <div class="portfolio-caption">
+                        <div class="portfolio-caption-heading">Fighting</div>
+                        <div class="portfolio-caption-subheading text-muted">#4</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Portfolio item 5 -->
+            <div class="col-lg-4 col-sm-6 mb-4 mb-sm-0">
+                <div class="portfolio-item">
+                    <a class="portfolio-link" data-bs-toggle="modal" href="#portfolioModal5">
+                        <div class="position-relative">
+                            <img class="img-fluid" src="static/assets/img/action.jpg" alt="Action / Adventure" />
+                            <div class="position-absolute top-50 start-50 translate-middle">
+                                <i class="fas fa-plus fa-3x my-plus"></i>
+                            </div>
+                        </div>
+                    </a>
+                    <div class="portfolio-caption">
+                        <div class="portfolio-caption-heading">Action / Adventure</div>
+                        <div class="portfolio-caption-subheading text-muted">#5</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Portfolio item 6 -->
+            <div class="col-lg-4 col-sm-6">
+                <div class="portfolio-item">
+                    <a class="portfolio-link" data-bs-toggle="modal" href="#portfolioModal6">
+                        <div class="position-relative">
+                            <img class="img-fluid" src="static/assets/img/racing.jpg" alt="Racing" />
+                            <div class="position-absolute top-50 start-50 translate-middle">
+                                <i class="fas fa-plus fa-3x my-plus"></i>
+                            </div>
+                        </div>
+                    </a>
+                    <div class="portfolio-caption">
+                        <div class="portfolio-caption-heading">Racing</div>
+                        <div class="portfolio-caption-subheading text-muted">#6</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+        <!-- About-->
+        <section class="page-section" id="about">
+            <div class="container">
+                <div class="text-center">
+                    <h2 class="section-heading text-uppercase">About</h2>
+                    <h3 class="section-subheading text-muted">Read here to find how we came to exist!</h3>
+                </div>
+                <ul class="timeline">
+                    <li>
+                        <div class="timeline-panel">
+                            <div class="timeline-heading">
+                                <h4>2016-2018</h4>
+                                <h4 class="subheading">Our Spawn Point</h4>
+                            </div>
+                            <div class="timeline-body"><p class="text-muted">FlowZone started as nothing than a small group of gamers from the same school who shared their collections with eachother. Late-night sessions, epic co-op runs, and game swaps built the foundation of our community. Split-screen battles, midnight gaming marathons, and arguing over which console ruled the era, all to create something that would change the future. What began as a small circle of friends created a wide community of local players and the discovery of more games and selling a variety of genres.   </p></div>
+                        </div>
+                    </li>
+                    <li class="timeline-inverted">
+                        <div class="timeline-panel">
+                            <div class="timeline-heading">
+                                <h4>October 2018-2019</h4>
+                                <h4 class="subheading">Power Unlock</h4>
+                            </div>
+                            <div class="timeline-body"><p class="text-muted"> After a couple of years of sharing ideas, showing our strengths and weaknesses, we decided that the time was right to create new things and work on something big. On October 19th, FlowZone officially launched the Premium FZ Hub, where gamers could trade and exchange games and collectibles with confidence. The FZ Hub is completely safe with prices at fair amounts to create an equal and safe community. </p></div>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="timeline-panel">
+                            <div class="timeline-heading">
+                                <h4>2021-2023</h4>
+                                <h4 class="subheading">Emperor's Expansion</h4>
+                            </div>
+                            <div class="timeline-body"><p class="text-muted"> FlowZone didn't want to be like any other gaming site, it aimed to be the place people would come to every day and every week. In a few years, to expand and give gamers more tradeworth, we released and sold hundreds of games with community reviews, complete recommendations and often cheap discounts. This period was called the EEP (Extensive Emperor Library). From this our ambitions grew and so did our community. </p></div>
+                        </div>
+                    </li>
+                    <li class="timeline-inverted">
+                        <div class="timeline-panel">
+                            <div class="timeline-heading">
+                                <h4>July 2025</h4>
+                                <h4 class="subheading">Phase Two Expansion</h4>
+                            </div>
+                            <div class="timeline-body"><p class="text-muted">By now, FlowZone wasn’t just a site — it was a full-on gaming universe. We rolled out tournaments, premium member perks, and special seasonal events that kept the hype alive all year long. Our Premium Trade Hub became the fastest, safest way to score rare finds, while our exclusive rewards program gave loyal players the recognition (and loot) they deserved. With every update, FlowZone continued to prove one thing — we’re not just following the gaming world, we’re shaping it.</p></div>
+                        </div>
+                    </li>
+                    <li class="timeline-inverted">
+                        <div class="timeline-image">
+                            <h4>
+                                The Present
+                                <br />
+                                Come to FlowZone, see what you like, buy what you like. Be part of our community!
+                            </h4>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </section>
+        <!-- Team-->
+        <section class="page-section bg-light" id="team">
+            <div class="container">
+                <div class="text-center">
+                    <h2 class="section-heading text-uppercase">Our Meta Team</h2>
+                    <h3 class="section-subheading text-muted">The Three Pillars, Our Best Sellers.</h3>
+                </div>
+                <div class="row">
+                    <div class="col-lg-4">
+                        <div class="team-member">
+                            <img class="mx-auto rounded-circle" src="static/assets/img/02.jpg" alt="..." />
+                            <h4>Sean (Cursors)</h4>
+                            <p class="text-muted">Lead Sales Strategist</p>
+                            <a class="btn btn-dark btn-social mx-2" href="#!" aria-label="Parveen Anand Twitter Profile"><i class="fab fa-twitter"></i></a>
+                            <a class="btn btn-dark btn-social mx-2" href="#!" aria-label="Parveen Anand Facebook Profile"><i class="fab fa-facebook-f"></i></a>
+                            <a class="btn btn-dark btn-social mx-2" href="#!" aria-label="Parveen Anand LinkedIn Profile"><i class="fab fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+                    <div class="col-lg-4">
+                        <div class="team-member">
+                            <img class="mx-auto rounded-circle" src="static/assets/img/01.jpg" alt="..." />
+                            <h4>Loben (Little Pump)</h4>
+                            <p class="text-muted">Senior Account Executive</p>
+                            <a class="btn btn-dark btn-social mx-2" href="#!" aria-label="Diana Petersen Twitter Profile"><i class="fab fa-twitter"></i></a>
+                            <a class="btn btn-dark btn-social mx-2" href="#!" aria-label="Diana Petersen Facebook Profile"><i class="fab fa-facebook-f"></i></a>
+                            <a class="btn btn-dark btn-social mx-2" href="#!" aria-label="Diana Petersen LinkedIn Profile"><i class="fab fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+                    <div class="col-lg-4">
+                        <div class="team-member">
+                            <img class="mx-auto rounded-circle" src="static/assets/img/03.jpg" alt="..." />
+                            <h4>Harry (Super Duper)</h4>
+                            <p class="text-muted">Business Development Specialist</p>
+                            <a class="btn btn-dark btn-social mx-2" href="#!" aria-label="Larry Parker Twitter Profile"><i class="fab fa-twitter"></i></a>
+                            <a class="btn btn-dark btn-social mx-2" href="#!" aria-label="Larry Parker Facebook Profile"><i class="fab fa-facebook-f"></i></a>
+                            <a class="btn btn-dark btn-social mx-2" href="#!" aria-label="Larry Parker LinkedIn Profile"><i class="fab fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-lg-8 mx-auto text-center"><p class="large text-muted">Feel free to contact any of our staff if needed using their contact pages.</p></div>
+                </div>
+            </div>
+        </section>
+        <!-- Clients-->
+        <div class="py-5">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-md-3 col-sm-6 my-3">
+                        <a href="#!"><img class="img-fluid img-brand d-block mx-auto" src="static/assets/img/microsoft.svg" alt="..." aria-label="Microsoft Logo" /></a>
+                    </div>
+                    <div class="col-md-3 col-sm-6 my-3">
+                        <a href="#!"><img class="img-fluid img-brand d-block mx-auto" src="static/assets/img/google.svg" alt="..." aria-label="Google Logo" /></a>
+                    </div>
+                    <div class="col-md-3 col-sm-6 my-3">
+                        <a href="#!"><img class="img-fluid img-brand d-block mx-auto" src="static/assets/img/facebook.svg" alt="..." aria-label="Facebook Logo" /></a>
+                    </div>
+                    <div class="col-md-3 col-sm-6 my-3">
+                        <a href="#!"><img class="img-fluid img-brand d-block mx-auto" src="static/assets/img/ibm.svg" alt="..." aria-label="IBM Logo" /></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Contact-->
+<!-- Contact / Comments -->
+<section class="page-section" id="contact">
+    <div class="container">
+        <div class="text-center mb-4">
+            <h2 class="section-heading text-uppercase">Contact / Comments</h2>
+            <h3 class="section-subheading text-muted">Leave your feedback or comment below!</h3>
+        </div>
+
+        <!-- Notes List -->
+        <ul class="list-group list-group-flush mb-4" id="notes">
+            {% for note in user.notes %}
+                <li class="list-group-item d-flex justify-content-between align-items-center">
+                    {{ note.data }}
+                    <button type="button" class="btn-close" onClick="deleteNote({{ note.id }})"></button>
+                </li>
+            {% endfor %}
+        </ul>
+
+        <!-- Add Note Form -->
+        <form method="POST">
+            <textarea name="note" id="note" class="form-control mb-3" placeholder="Write your comment here..." required></textarea>
+            <div class="text-center">
+                <button type="submit" class="btn btn-success">Add Comment</button>
+            </div>
+        </form>
+    </div>
+</section>
+
+        <!-- Footer-->
+        <footer class="footer py-4">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-4 text-lg-start">Copyright &copy; Your Website 2023</div>
+                    <div class="col-lg-4 my-3 my-lg-0">
+                        <a class="btn btn-dark btn-social mx-2" href="#!" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a class="btn btn-dark btn-social mx-2" href="#!" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a class="btn btn-dark btn-social mx-2" href="#!" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                    <div class="col-lg-4 text-lg-end">
+                        <a class="link-dark text-decoration-none me-3" href="#!">Privacy Policy</a>
+                        <a class="link-dark text-decoration-none" href="#!">Terms of Use</a>
+                    </div>
+                </div>
+            </div>
+        </footer>
+        <!-- Portfolio Modals-->
+        <!-- Portfolio item 1 modal popup-->
+        <div class="portfolio-modal modal fade" id="portfolioModal1" tabindex="-1" role="dialog" aria-hidden="true">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="container">
+                        <div class="row justify-content-center">
+                            <div class="col-lg-8">
+                                <div class="modal-body">
+                                    <!-- Project details-->
+                                    <h2 class="text-uppercase">Asassin's Creed Odyssey</h2>
+                                    <p class="item-intro text-muted"></p>
+                                    <img class="img-fluid d-block mx-auto" src="static/assets/img/rpg.jpg" alt="..." />
+                                    <p>Assassin’s Creed Odyssey is an action-adventure RPG set in Ancient Greece during the Peloponnesian War. Players choose to play as either Alexios or Kassandra, exploring a massive open world filled with quests, naval battles, and mythological elements, while shaping the story through dialogue choices and branching endings.</p>
+                                    <ul class="list-inline">
+                                        <li>
+                                            <strong>Client:</strong>
+                                            Playstation & Xbox
+                                        </li>
+                                        <li>
+                                            <strong>Category:</strong>
+                                            Role Playing Game (RPG)
+                                        </li>
+                                    </ul>
+                                    <button class="btn btn-primary btn-xl text-uppercase" data-bs-dismiss="modal" type="button">
+                                        <i class="fas fa-xmark me-1"></i>
+                                        Close Project
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Portfolio item 2 modal popup-->
+        <div class="portfolio-modal modal fade" id="portfolioModal2" tabindex="-1" role="dialog" aria-hidden="true">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="container">
+                        <div class="row justify-content-center">
+                            <div class="col-lg-8">
+                                <div class="modal-body">
+                                    <!-- Project details-->
+                                    <h2 class="text-uppercase">NBA 2K25</h2>
+                                    <img class="img-fluid d-block mx-auto" src="static/assets/img/sport.jpg" alt="..." />
+                                    <p>NBA 2K25 is the latest installment in the popular basketball simulation series. It features realistic player animations, updated rosters, and enhanced gameplay mechanics for both console and PC. Players can compete in career modes, online matches, and MyTeam, while experiencing immersive graphics and lifelike court action that brings the NBA experience to life.</p>
+                                    <ul class="list-inline">
+                                        <li>
+                                            <strong>Client:</strong>
+                                            Playstation & Xbox
+                                        </li>
+                                        <li>
+                                            <strong>Category:</strong>
+                                            Sports
+                                        </li>
+                                    </ul>
+                                    <button class="btn btn-primary btn-xl text-uppercase" data-bs-dismiss="modal" type="button">
+                                        <i class="fas fa-xmark me-1"></i>
+                                        Close Project
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Portfolio item 3 modal popup-->
+        <div class="portfolio-modal modal fade" id="portfolioModal3" tabindex="-1" role="dialog" aria-hidden="true">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="container">
+                        <div class="row justify-content-center">
+                            <div class="col-lg-8">
+                                <div class="modal-body">
+                                    <!-- Project details-->
+                                    <h2 class="text-uppercase">Call of Duty: Warzone</h2>
+                                    <img class="img-fluid d-block mx-auto" src="static/assets/img/fps.jpg" alt="..." />
+                                    <p>A free-to-play battle royale and multiplayer game set in the Call of Duty universe. Players compete in large-scale matches with up to 150 players, featuring intense gunplay, tactical loadouts, and evolving in-game events.</p>
+                                    <ul class="list-inline">
+                                        <li>
+                                            <strong>Client:</strong>
+                                            Playstation & Xbox
+                                        </li>
+                                        <li>
+                                            <strong>Category:</strong>
+                                            FPS / Shooter
+                                        </li>
+                                    </ul>
+                                    <button class="btn btn-primary btn-xl text-uppercase" data-bs-dismiss="modal" type="button">
+                                        <i class="fas fa-xmark me-1"></i>
+                                        Close Project
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Portfolio item 4 modal popup-->
+        <div class="portfolio-modal modal fade" id="portfolioModal4" tabindex="-1" role="dialog" aria-hidden="true">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="container">
+                        <div class="row justify-content-center">
+                            <div class="col-lg-8">
+                                <div class="modal-body">
+                                    <!-- Project details-->
+                                    <h2 class="text-uppercase">Tekken 8</h2>
+                                    <img class="img-fluid d-block mx-auto" src="static/assets/img/fighting.jpg" alt="..." />
+                                    <p>The newest entry in the legendary fighting game series, Tekken 8 delivers high-octane, 3D combat with stunning next-gen graphics and fluid animations. The game features a diverse roster of returning and new characters, each with unique fighting styles and combos. Players can enjoy a cinematic story mode, ranked online matches, and local competitive battles, with deep mechanics that reward skill and strategy.</p>
+                                    <ul class="list-inline">
+                                        <li>
+                                            <strong>Client:</strong>
+                                            Playstation 5 & Xbox Series X/S
+                                        </li>
+                                        <li>
+                                            <strong>Category:</strong>
+                                            Fighting
+                                        </li>
+                                    </ul>
+                                    <button class="btn btn-primary btn-xl text-uppercase" data-bs-dismiss="modal" type="button">
+                                        <i class="fas fa-xmark me-1"></i>
+                                        Close Project
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Portfolio item 5 modal popup-->
+        <div class="portfolio-modal modal fade" id="portfolioModal5" tabindex="-1" role="dialog" aria-hidden="true">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="container">
+                        <div class="row justify-content-center">
+                            <div class="col-lg-8">
+                                <div class="modal-body">
+                                    <!-- Project details-->
+                                    <h2 class="text-uppercase">Grand Theft Auto V</h2>
+                                    <img class="img-fluid d-block mx-auto" src="static/assets/img/action.jpg" alt="..." />
+                                    <p>GTA 5 is an open-world action-adventure game set in the sprawling city of Los Santos and the surrounding countryside. Players switch between three protagonists—Michael, Franklin, and Trevor—each with unique skills and storylines, completing missions that range from high-stakes heists to everyday criminal escapades. The game combines driving, shooting, exploration, and a rich narrative, offering both a single-player campaign and the massively popular online mode, GTA Online, which lets players create characters, build criminal empires, and participate in dynamic multiplayer events.</p>
+                                    <ul class="list-inline">
+                                        <li>
+                                            <strong>Client:</strong>
+                                            Playstation & Xbox
+                                        </li>
+                                        <li>
+                                            <strong>Category:</strong>
+                                            Action / Adventure
+                                        </li>
+                                    </ul>
+                                    <button class="btn btn-primary btn-xl text-uppercase" data-bs-dismiss="modal" type="button">
+                                        <i class="fas fa-xmark me-1"></i>
+                                        Close Project
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Portfolio item 6 modal popup-->
+        <div class="portfolio-modal modal fade" id="portfolioModal6" tabindex="-1" role="dialog" aria-hidden="true">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="container">
+                        <div class="row justify-content-center">
+                            <div class="col-lg-8">
+                                <div class="modal-body">
+                                    <!-- Project details-->
+                                    <h2 class="text-uppercase">Forza Horizon 5</h2>
+                                    <img class="img-fluid d-block mx-auto" src="static/assets/img/racing.jpg" alt="..." />
+                                    <p>Forza Horizon 5 is an open-world racing game set in a stunning, diverse representation of Mexico. Players can explore deserts, jungles, beaches, and cities while participating in thousands of events, including street races, off-road challenges, and seasonal competitions. The game features hundreds of meticulously detailed cars, dynamic weather and seasons, and a robust multiplayer mode that lets players join online festivals and cooperative challenges. Its combination of realistic driving physics, breathtaking visuals, and freedom of exploration makes it one of the most acclaimed racing games on modern consoles.</p>
+                                    <ul class="list-inline">
+                                        <li>
+                                            <strong>Client:</strong>
+                                            Playstation 5 & Xbox
+                                        </li>
+                                        <li>
+                                            <strong>Category:</strong>
+                                            Racing
+                                        </li>
+                                    </ul>
+                                    <button class="btn btn-primary btn-xl text-uppercase" data-bs-dismiss="modal" type="button">
+                                        <i class="fas fa-xmark me-1"></i>
+                                        Close Project
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Core theme JS-->
+        <script src="js/scripts.js"></script>
+        <script src="https://cdn.startbootstrap.com/sb-forms-latest.js"></script>
+
+
+
+
+
+
+{% endblock %}
